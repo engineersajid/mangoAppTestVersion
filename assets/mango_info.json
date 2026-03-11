@@ -1,0 +1,86 @@
+{
+  "Amrapali": {
+    "name": "Amrapali",
+    "origin": "India",
+    "taste": "Sweet and rich",
+    "season": "June to July",
+    "nutrition": "Rich in beta-carotene and vitamin A, supports eye health, boosts immunity, and provides dietary fiber for digestion."
+  },
+  "Banana": {
+    "name": "Banana Mango",
+    "origin": "Bangladesh",
+    "taste": "Mildly sweet",
+    "season": "May to June",
+    "nutrition": "Contains vitamin C, potassium, and antioxidants that support heart health and reduce inflammation."
+  },
+  "Bari 4": {
+    "name": "Bari 4",
+    "origin": "Bangladesh Agricultural Research Institute",
+    "taste": "Balanced sweetness",
+    "season": "June",
+    "nutrition": "High in vitamin C and fiber, helps improve skin health, digestion, and overall immunity."
+  },
+  "Fazli": {
+    "name": "Fazli",
+    "origin": "Rajshahi, Bangladesh",
+    "taste": "Moderately sweet",
+    "season": "Late July to August",
+    "nutrition": "Provides vitamin A, folate, and antioxidants, beneficial for metabolism and energy production."
+  },
+  "Gopalbhog": {
+    "name": "Gopalbhog",
+    "origin": "Rajshahi, Bangladesh",
+    "taste": "Sweet and juicy",
+    "season": "May to June",
+    "nutrition": "Rich in natural sugars, vitamin C, and polyphenols that support hydration and immunity."
+  },
+  "Govindobhog": {
+    "name": "Govindobhog",
+    "origin": "India",
+    "taste": "Sweet",
+    "season": "June",
+    "nutrition": "Contains dietary fiber, vitamin E, and antioxidants that aid digestion and protect against oxidative stress."
+  },
+  "Harivanga": {
+    "name": "Harivanga",
+    "origin": "Rangpur, Bangladesh",
+    "taste": "Sweet and juicy",
+    "season": "July",
+    "nutrition": "High in vitamin C, copper, and fiber, supports bone strength and gut health."
+  },
+  "Himsagar": {
+    "name": "Himsagar",
+    "origin": "West Bengal, India",
+    "taste": "Sweet and aromatic",
+    "season": "May to June",
+    "nutrition": "Packed with vitamins A and C along with digestive enzymes that support liver and digestive health."
+  },
+  "Khrishapat": {
+    "name": "Khrishapat",
+    "origin": "Chapainawabganj, Bangladesh",
+    "taste": "Sweet",
+    "season": "May to June",
+    "nutrition": "Good source of vitamin C, polyphenols, and fiber that help in boosting immunity and preventing anemia."
+  },
+  "Langra": {
+    "name": "Langra",
+    "origin": "Varanasi, India",
+    "taste": "Tangy-sweet",
+    "season": "July",
+    "nutrition": "Contains vitamin K, antioxidants, and potassium which support heart health and detoxification."
+  },
+  "Ranibhog": {
+    "name": "Ranibhog",
+    "origin": "Bangladesh",
+    "taste": "Sweet and juicy",
+    "season": "June to July",
+    "nutrition": "Rich in vitamin C, magnesium, and digestive enzymes that support skin health and metabolism."
+  },
+  "Sundari": {
+    "name": "Sundari",
+    "origin": "Bangladesh",
+    "taste": "Sweet and fleshy",
+    "season": "Mid-June",
+    "nutrition": "Provides vitamin A, dietary fiber, and antioxidants that help improve eyesight and digestion."
+  }
+}
